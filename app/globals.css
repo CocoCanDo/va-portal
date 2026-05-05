@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #c8a96e;
+  --dark: #0e0e0e;
+}
+
+body {
+  background: #0e0e0e;
+  color: #f0ede8;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(240,237,232,0.15); border-radius: 2px; }
+
+/* Input styles */
+input, textarea, select {
+  background: rgba(240,237,232,0.04) !important;
+  border: 0.5px solid rgba(240,237,232,0.14) !important;
+  border-radius: 8px !important;
+  color: #f0ede8 !important;
+  font-family: 'DM Sans', sans-serif !important;
+  outline: none !important;
+  transition: border-color 0.15s !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: rgba(200,169,110,0.6) !important;
+}
+
+select option { background: #1a1a1a; }
+
+::placeholder { color: rgba(240,237,232,0.3) !important; }
